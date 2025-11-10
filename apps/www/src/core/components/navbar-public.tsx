@@ -9,7 +9,7 @@ import { Button } from "@heroui/react";
 import { useTranslation } from "react-i18next";
 import { Link } from "@tanstack/react-router";
 
-import { ThemeSwitch } from "./theme-switch";
+import { ThemeSwitch } from "../../profile/theme-switch";
 
 export const NavbarPublic = () => {
   const { t } = useTranslation();

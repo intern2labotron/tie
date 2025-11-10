@@ -8,4 +8,4 @@ export { default as MNavbarMenuItems } from "./navbar-menu-item";
 export { NavbarPublic } from "./navbar-public";
 export * from "./primitives";
 export { default as MSplashPage } from "./splash";
-export { ThemeSwitch } from "./theme-switch";
+export { ThemeSwitch } from "../../profile/theme-switch";

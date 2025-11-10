@@ -1,10 +1,5 @@
 import { cn, link } from "@heroui/react";
-import {
-  Navbar as HeroUINavbar,
-  NavbarBrand,
-  NavbarContent,
-  NavbarItem,
-} from "@heroui/react";
+import { NavbarBrand, NavbarContent, NavbarItem } from "@heroui/react";
 import {
   Avatar,
   Button,
@@ -16,16 +11,18 @@ import {
   Skeleton,
   useDisclosure,
   User,
+  Navbar as HeroUINavbar,
 } from "@heroui/react";
 import { LogOut, User2 } from "lucide-react";
 import toast from "react-hot-toast";
 import { useTranslation } from "react-i18next";
 import { Link } from "@tanstack/react-router";
+import { Paintbrush } from "lucide-react";
 
 import { toastMessage } from "../utils";
+import { ThemeSwitch } from "../../profile/theme-switch";
 
 import MNavbarMenuItems, { MNavbarMenuItemsProps } from "./navbar-menu-item";
-import { ThemeSwitch } from "./theme-switch";
 
 import { useLogout } from "@/features/auth";
 import { useGetUserMe, useGetImageProfile } from "@/features/user";
@@ -46,6 +43,14 @@ export const NavbarAuthed = () => {
       padding: 0,
       onClose: onClose,
     },
+    {
+      path: "/profile/theme-generator",
+      name: "theme-generator",
+      display_name: t("navbar.profile.theme_generator"),
+      icon: <Paintbrush size={18} />,
+      padding: 0,
+      onClose: onClose,
+    },
   ];
 
   return (
@@ -63,6 +68,15 @@ export const NavbarAuthed = () => {
               <p className="font-bold text-inherit">{t("navbar.brand")}</p>
             </Link>
           </NavbarBrand>
+        </NavbarContent>
+
+        <NavbarContent className="hidden sm:flex gap-4" justify="center">
+          <NavbarItem>
+            <Link color="foreground" to="/profile/theme-generator">
+              {t("navbar.profile.theme_generator")}
+            </Link>
+          </NavbarItem>
+          {/* You can add more navigation items here in the future */}
         </NavbarContent>
 
         <NavbarContent justify="end">

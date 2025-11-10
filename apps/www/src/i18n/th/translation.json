@@ -1,7 +1,7 @@
 {
   "landing_page": {
-    "title_2": "SUTTAPAK STARTER",
-    "title_1": "STARTER",
+    "title_2": "ณชลช์ นามอุบล",
+    "title_1": "อั้ม",
     "description": "GOLANG GIN + REACT VITE + POSTGRESQL + DOCKER",
     "snippet_1": "หากยังไม่ได้ลงทะเบียนสามารถเข้าใช้งานได้ที่ "
   },
@@ -11,7 +11,8 @@
     "register": "ลงทะเบียน",
     "profile": {
       "profile": "โปรไฟล์",
-      "logout": "ออกจากระบบ"
+      "logout": "ออกจากระบบ",
+      "theme_generator": "ตัวสร้างธีม"
     },
     "admin": {
       "header_title": "ADMIN",

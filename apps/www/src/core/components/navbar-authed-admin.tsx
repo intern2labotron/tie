@@ -26,7 +26,7 @@ import { Link } from "@tanstack/react-router";
 import { toastMessage } from "../utils";
 
 import MNavbarMenuItems, { MNavbarMenuItemsProps } from "./navbar-menu-item";
-import { ThemeSwitch } from "./theme-switch";
+import { ThemeSwitch } from "../../profile/theme-switch";
 
 import { useGetImageProfile, useGetUserMe } from "@/features/user";
 import { useLogout } from "@/features/auth";

@@ -54,7 +54,4 @@ services:
     restart: always
     # ports:
     #   - "8080:8080"
-networks:
-  default:
-    name: root_network
-    external: true
+
